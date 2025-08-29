@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "n+veD7MJYRt9E+Z/4BOd5AqUpvdNFrjtZbl0iGy6IMc=",
+  "Source": "JwtMvcApp",
+  "BasePath": "_content/JwtMvcApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
